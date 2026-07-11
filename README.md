@@ -1,8 +1,10 @@
 # YTRSS
+<img width="1366" height="603" alt="Screenshot from 2026-07-11 18-11-46" src="https://github.com/user-attachments/assets/e0c38f6d-1be8-4aa2-8e3d-e8a5b94345dc" />
 
 YouTube RSS Multiview — tampilkan video terbaru dari beberapa channel YouTube dalam satu halaman. Auto-refresh setiap 30 menit. Shorts otomatis dikecualikan.
 
 ## Fitur
+<img width="1366" height="605" alt="Screenshot from 2026-07-11 18-11-52" src="https://github.com/user-attachments/assets/8fb0799c-2d4e-4f4c-8814-f5f9e4b32775" />
 
 - Tambah banyak channel YouTube (via @handle atau URL)
 - Kumpulan video dari semua channel dalam satu grid, diurutkan terbaru
@@ -12,6 +14,7 @@ YouTube RSS Multiview — tampilkan video terbaru dari beberapa channel YouTube 
 - Channel & data tersimpan di localStorage browser
 
 ## Cara Pakai
+<img width="1366" height="599" alt="Screenshot from 2026-07-11 21-41-13" src="https://github.com/user-attachments/assets/3a9fd63e-8a66-4668-8f6e-bf0b9782dd05" />
 
 ### Via STB Server (Python)
 
